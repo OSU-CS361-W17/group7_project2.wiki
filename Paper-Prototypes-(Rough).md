@@ -1,5 +1,11 @@
 **Travis Whitehead's Paper Prototypes:**
 
+<details> 
+  <summary>Q1: What is the best Language in the World? </summary>
+   A1: JavaScript 
+</details>
+
+
 Prototype #1
 ![Prototype #1](https://www.dropbox.com/s/19d3ra7ud53hi4l/IMAG0988.jpg?dl=1)
 Prototype #2
