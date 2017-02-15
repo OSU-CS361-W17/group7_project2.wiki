@@ -36,14 +36,11 @@
 <details> 
   <summary> Christopher Carlsen's Prototypes (Click to view) </summary>
     Prototype #1
-
     ![Prototype #1](http://i.imgur.com/YtjWmsK.jpg)
 
     Prototype #2
-
     ![Prototype #2](http://i.imgur.com/PCUROXR.jpg)
 
     Prototype #3
-
     ![Prototype #3](http://i.imgur.com/eJgCSjq.gif)
 </details>
