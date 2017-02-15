@@ -23,6 +23,7 @@
 
 **Sean Wilton's Paper Prototypes:**
 <details> 
+  <summary> Sean Wilton's Prototypes (Click to view) </summary>
   Prototype #1
   ![Prototype #1](http://i.imgur.com/HR3iQEA.jpg)
   Prototype #2
@@ -33,6 +34,7 @@
 
 **Christopher Carlsen's Paper Prototypes:**
 <details> 
+  <summary> Christopher Carlsen's Prototypes (Click to view) </summary>
   Prototype #1
   ![Prototype #1](http://i.imgur.com/YtjWmsK.jpg)
   Prototype #2
