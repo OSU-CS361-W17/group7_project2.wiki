@@ -20,3 +20,41 @@
   Prototype #3
   ![Prototype #3](http://i.imgur.com/3PrfIlk.jpg)
 </details>
+
+**Brennan Giles' Paper Prototypes:**
+<details> 
+  <summary> Brennan Giles Prototypes (Click to view) </summary>
+  Prototype #1 & 2
+  ![Prototype #1 & 2](http://i.imgur.com/MPAbAiT.jpg)
+  Prototype #3
+  ![Prototype #3](http://i.imgur.com/3PrfIlk.jpg)
+</details>
+
+**Brennan Giles' Paper Prototypes:**
+<details> 
+  <summary> Brennan Giles' Prototypes (Click to view) </summary>
+  Prototype #1 & 2
+  ![Prototype #1 & 2](http://i.imgur.com/MPAbAiT.jpg)
+  Prototype #3
+  ![Prototype #3](http://i.imgur.com/3PrfIlk.jpg)
+</details>
+
+**Sean Wilton's Paper Prototypes:**
+<details> 
+  Prototype #1
+  ![Prototype #1](http://i.imgur.com/HR3iQEA.jpg)
+  Prototype #2
+  ![Prototype #2](http://i.imgur.com/DKligUs.jpg)
+  Prototype #3
+  ![Prototype #3](http://i.imgur.com/5zvLN.jpg)
+</details>
+
+**Christopher Carlsen's Paper Prototypes:**
+<details> 
+  Prototype #1
+  ![Prototype #1](http://i.imgur.com/YtjWmsK.jpg)
+  Prototype #2
+  ![Prototype #2](http://i.imgur.com/PCUROXR.jpg)
+  Prototype #3
+  ![Prototype #3](http://i.imgur.com/eJgCSjq.gif)
+</details>
