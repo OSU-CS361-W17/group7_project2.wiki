@@ -21,24 +21,6 @@
   ![Prototype #3](http://i.imgur.com/3PrfIlk.jpg)
 </details>
 
-**Brennan Giles' Paper Prototypes:**
-<details> 
-  <summary> Brennan Giles Prototypes (Click to view) </summary>
-  Prototype #1 & 2
-  ![Prototype #1 & 2](http://i.imgur.com/MPAbAiT.jpg)
-  Prototype #3
-  ![Prototype #3](http://i.imgur.com/3PrfIlk.jpg)
-</details>
-
-**Brennan Giles' Paper Prototypes:**
-<details> 
-  <summary> Brennan Giles' Prototypes (Click to view) </summary>
-  Prototype #1 & 2
-  ![Prototype #1 & 2](http://i.imgur.com/MPAbAiT.jpg)
-  Prototype #3
-  ![Prototype #3](http://i.imgur.com/3PrfIlk.jpg)
-</details>
-
 **Sean Wilton's Paper Prototypes:**
 <details> 
   Prototype #1
