@@ -2,17 +2,17 @@
 
 <details>
   <summary> Regular: This is how the interface will look when the user is in the middle of playing a game.http://imgur.com/affwZgi</summary>
-    ![Regular](http://imgur.com/affwZgi)
+    ![Regular](http://imgur.com/O0c7Kgd)
 </details>
 
 <details>
   <summary> Blank: This is how the interface will look when the user starts a new game.</summary>
-    ![Blank](http://imgur.com/crcXsFf)
+    ![Blank](http://imgur.com/ePktCIV)
 </details>
 
 <details>
   <summary> Error: This is how the interface will look when the user tries to do an illegal move.</summary>
-    ![Prototype #3](http://imgur.com/eno1jIH)
+    ![Prototype #3](http://i.imgur.com/eno1jIH.jpg)
 </details>
 
 * Regular: User Interface Greatly enhanced with a more screen efficient layout, interactive elements, and audio integration. Scan feature integrated for more dynamic gameplay.
