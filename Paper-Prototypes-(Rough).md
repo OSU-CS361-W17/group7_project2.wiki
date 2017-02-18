@@ -19,9 +19,9 @@
 **Sean Wilton's Paper Prototypes:**
 <details> 
   <summary> Sean Wilton's Prototypes (Click to view) </summary>
-  ![Prototype #1](http://i.imgur.com/HR3iQEA.jpg)
-  ![Prototype #2](http://i.imgur.com/DKligUs.jpg)
-  ![Prototype #3](http://i.imgur.com/5zvLN.jpg)
+  ![Prototype #1](https://www.dropbox.com/s/cj1cpojuqwzj3l3/New%20Doc%202017-02-17_1.jpg?dl=0)
+  ![Prototype #2](https://www.dropbox.com/s/qwd224b0e18p173/New%20Doc%202017-02-17_2.jpg?dl=0)
+  ![Prototype #3](https://www.dropbox.com/s/6u1nmytuk1m2oy4/New%20Doc%202017-02-17_3.jpg?dl=0)
 </details>
 
 **Christopher Carlsen's Paper Prototypes:**
