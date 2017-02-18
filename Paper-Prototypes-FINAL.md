@@ -1,7 +1,7 @@
 **FINAL PROTOTYPES:**
 
 <details>
-  <summary> Regular: This is how the interface will look when the user is in the middle of playing a game.http://imgur.com/affwZgi</summary>
+  <summary> Regular: This is how the interface will look when the user is in the middle of playing a game.</summary>
     ![Regular](http://i.imgur.com/O0c7Kgd.jpg)
 </details>
 
