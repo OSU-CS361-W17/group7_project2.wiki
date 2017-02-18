@@ -2,12 +2,12 @@
 
 <details>
   <summary> Regular: This is how the interface will look when the user is in the middle of playing a game.http://imgur.com/affwZgi</summary>
-    ![Regular](http://imgur.com/O0c7Kgd)
+    ![Regular](http://i.imgur.com/O0c7Kgd.jpg)
 </details>
 
 <details>
   <summary> Blank: This is how the interface will look when the user starts a new game.</summary>
-    ![Blank](http://imgur.com/ePktCIV)
+    ![Blank](http://i.imgur.com/ePktCIV.jpg)
 </details>
 
 <details>
