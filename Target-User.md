@@ -6,7 +6,6 @@ Our target user population includes people who...
 * feel engaged by single-player games, or don't mind playing against an AI
 
 Abby:
-
-**Age:** 34
-**Job:** Used Car Salesman
-**Location:** Toronto
+* **Age:** 34
+* **Job:** Used Car Salesman
+* **Location:** Toronto
