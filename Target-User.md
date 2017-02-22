@@ -4,3 +4,8 @@ Our target user population includes people who...
 * enjoy strategy games, or battleship specifically
 * have internet access
 * feel engaged by single-player games, or don't mind playing against an AI
+
+Abby:
+**Age:** 34
+**Job:** Used Car Salesman
+**Location:** Toronto
