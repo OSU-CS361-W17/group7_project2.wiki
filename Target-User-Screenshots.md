@@ -5,12 +5,14 @@
     ![Clean](http://i.imgur.com/57oNu0M.jpg)
 </details>
 
+
 **Placing Ships:**
 
 <details> 
   <summary> Placing Ships (Click to view) </summary>
   ![Placing Ships](http://i.imgur.com/veykfuE.jpg)
 </details>
+
 
 **Ships Placed:**
 
@@ -19,12 +21,14 @@
   ![Ships Placed](http://i.imgur.com/aqVblM3.jpg)
 </details>
 
+
 **Using Scan Feature:**
 
 <details> 
   <summary> Using Scan Feature (Click to view) </summary>
     ![Using Scan Feature](http://i.imgur.com/NnbFnEe.jpg)
 </details>
+
 
 **After Scan/Game Over:**
 
