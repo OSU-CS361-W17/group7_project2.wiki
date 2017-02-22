@@ -5,8 +5,7 @@
     ![Clean](http://i.imgur.com/57oNu0M.jpg)
 </details>
 
-
-
+-----
 
 **Placing Ships:**
 
@@ -15,8 +14,7 @@
   ![Placing Ships](http://i.imgur.com/veykfuE.jpg)
 </details>
 
-
-
+-----
 
 **Ships Placed:**
 
@@ -25,8 +23,7 @@
   ![Ships Placed](http://i.imgur.com/aqVblM3.jpg)
 </details>
 
-
-
+-----
 
 **Using Scan Feature:**
 
@@ -35,8 +32,7 @@
     ![Using Scan Feature](http://i.imgur.com/NnbFnEe.jpg)
 </details>
 
-
-
+-----
 
 **After Scan/Game Over:**
 
